@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Register</title>
+</head>
+<body>
+
+<h2>Register</h2>
+
+<p th:if="${error}" th:text="${error}" style="color:red;"></p>
+
+<form th:action="@{/auth/send-otp}" method="post">
+
+    Full Name: <input name="fullName"/><br><br>
+
+    Email: <input name="email"/><br><br>
+
+    Phone Number: <input name="phoneNumber"/><br><br>
+
+    Password: <input type="password" name="password"/><br><br>
+
+    <button type="submit">Send OTP</button>
+</form>
+
+<br>
+<a th:href="@{/login}">Back to Log in</a>
+
+</body>
+</html>

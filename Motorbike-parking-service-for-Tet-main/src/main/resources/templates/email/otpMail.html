@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body style="font-family: Arial; background-color:#f4f6f8; padding:20px;">
+
+<div style="max-width:600px;margin:auto;background:white;padding:30px;border-radius:8px;text-align:center;">
+
+    <h2 style="color:#2b7cff;">Xác thực đăng ký</h2>
+
+    <p>Mã OTP của bạn là:</p>
+
+    <div style="font-size:36px;font-weight:bold;letter-spacing:10px;margin:20px 0;">
+        <span th:text="${otp}"></span>
+    </div>
+
+    <p>Mã có hiệu lực trong <b>5 phút</b>. Đừng chia sẻ cho ai nhé!</p>
+
+</div>
+
+</body>
+</html>
